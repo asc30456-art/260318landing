@@ -1,0 +1,168 @@
+/* Base Styles for 50-60s Seniors - Elegant Dark Mode */
+:root {
+    --primary-color: #FF5F7E; /* Soft warm rose (keeps the lovely vibe) */
+    --primary-hover: #E84D6A;
+    --bg-light: #1A1618; /* Very dark warm gray/plum */
+    --bg-soft: #272124;  /* Slightly lighter dark background for contrast */
+    --bg-accent: #3A2C30; /* Borders and subtle accents */
+    --text-dark: #FFEFF1; /* Main text is now light/pinkish-white for dark mode */
+    --text-muted: #BFA5AC; /* Muted text */
+    --accent-color: #FF9EAA; /* Light accent pink */
+    --font-size-base: 20px; /* Large default font */
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 48px;
+    --spacing-xl: 80px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: var(--font-size-base);
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--bg-light);
+    word-break: keep-all; 
+}
+
+/* Typography Scale */
+h1, h2, h3 { line-height: 1.35; font-weight: 700; margin-bottom: var(--spacing-sm); color: #FFFFFF; }
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.4rem; }
+p { margin-bottom: var(--spacing-sm); }
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.mt-4 { margin-top: var(--spacing-sm); }
+.mb-8 { margin-bottom: var(--spacing-lg); }
+
+/* Layout & Sections */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+section {
+    padding: var(--spacing-xl) 0;
+}
+
+.light-bg { background-color: var(--bg-light); }
+.dark-bg { background-color: var(--bg-soft); } /* Renamed internally to soft-bg while keeping class name for HTML compat */
+.highlight-bg { background-color: var(--bg-accent); border-top: 1px solid #4a383d; border-bottom: 1px solid #4a383d; }
+
+/* Emphasized Text */
+.highlight {
+    color: var(--primary-color);
+    font-weight: 900;
+}
+
+/* Images */
+.hero-image, .content-image {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    margin: 30px auto;
+    display: block;
+    border: 3px solid var(--bg-accent);
+}
+
+/* Buttons (Large, lovely, easy to tap) */
+.btn {
+    display: inline-block;
+    padding: 16px 32px;
+    border-radius: 50px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(255, 95, 126, 0.3);
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    max-width: 360px;
+}
+
+.btn-primary { background-color: var(--primary-color); color: white; }
+.btn-primary:hover { background-color: var(--primary-hover); transform: translateY(-3px); box-shadow: 0 8px 20px rgba(255, 95, 126, 0.5); }
+
+.btn-secondary { background-color: transparent; color: var(--primary-color); border: 2px solid var(--primary-color); }
+.btn-secondary:hover { background-color: rgba(255, 95, 126, 0.1); transform: translateY(-3px); }
+
+/* Section Specific Styles */
+
+/* 1. Hero */
+.hero { padding: 80px 0 60px; }
+.hero-title { margin-bottom: 20px; }
+.hero-subtitle { font-size: 1.25rem; margin-bottom: 20px; color: var(--text-muted); }
+.trust-badges { margin-top: 30px; display: flex; flex-direction: column; gap: 15px; font-size: 1.15rem; color: var(--text-muted); font-weight: 500; }
+.trust-badges i { color: var(--primary-color); vertical-align: middle; font-size: 1.4rem; }
+
+/* 2. Pain Points */
+.pain-list { list-style: none; margin: 40px auto; max-width: 600px; background: var(--bg-soft); padding: 35px; border-radius: 20px; border: 2px solid var(--bg-accent); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); }
+.pain-list li { margin-bottom: 20px; font-size: 1.15rem; display: flex; gap: 12px; align-items: flex-start; }
+.pain-list i { color: #FFA07A; font-size: 1.5rem; margin-top: 4px; }
+.empathy-closing { font-size: 1.4rem; color: var(--primary-color); margin-top: 20px; }
+
+/* 3. Solution */
+.solution-intro { font-size: 1.25rem; margin-bottom: 40px; color: var(--text-muted); }
+.before-after-grid { display: flex; flex-direction: column; gap: 20px; }
+.card { background: var(--bg-light); padding: 25px 30px; border-radius: 20px; text-align: left; box-shadow: 0 6px 16px rgba(0,0,0,0.2); border: 1px solid var(--bg-accent); }
+.before { color: var(--text-muted); margin-bottom: 12px; font-size: 1.1rem; }
+.after { color: var(--text-dark); font-size: 1.25rem; margin-bottom: 0; }
+.after i { color: var(--primary-color); }
+
+/* 4. Features */
+.features-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 40px; }
+@media (min-width: 600px) { .features-grid { grid-template-columns: 1fr 1fr; } }
+.feature-card { background: var(--bg-light); border: 1px solid var(--bg-accent); border-radius: 20px; padding: 35px 25px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); transition: transform 0.3s ease; }
+.feature-card:hover { transform: translateY(-5px); box-shadow: 0 12px 30px rgba(0,0,0,0.3); }
+.icon-circle { width: 80px; height: 80px; background: var(--bg-accent); color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; margin: 0 auto 20px; }
+.feature-card h3 { color: var(--primary-color); margin-bottom: 12px; }
+
+/* 5. How it Works */
+.steps-flex { display: flex; flex-direction: column; gap: 20px; align-items: center; margin-top: 40px; }
+.step-item { background: var(--bg-light); padding: 30px 25px; border-radius: 20px; width: 100%; border-top: 5px solid var(--primary-color); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
+.step-num { width: 45px; height: 45px; background: var(--bg-accent); color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: bold; margin: 0 auto 15px; }
+
+/* 6. Benefits */
+.benefits-list { list-style: none; margin: 40px auto 0; max-width: 500px; display: flex; flex-direction: column; gap: 18px; }
+.benefits-list li { font-size: 1.25rem; font-weight: 700; display: flex; gap: 15px; align-items: center; padding: 20px; background: var(--bg-soft); border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); border: 1px solid var(--bg-accent); }
+.benefits-list i { color: var(--primary-color); font-size: 1.6rem; }
+
+/* 7. Social Proof */
+.testimonial-grid { display: flex; flex-direction: column; gap: 24px; margin-top: 40px; }
+.testimonial-card { background: var(--bg-light); padding: 30px 25px; border-radius: 20px; border-left: 5px solid var(--primary-color); text-align: left; box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
+.quote { font-size: 1.25rem; font-style: italic; margin-bottom: 15px; color: var(--text-dark); line-height: 1.7; }
+.author { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 0; text-align: right; font-weight: 600; }
+
+/* 9. FAQ */
+.faq-item { background: var(--bg-soft); border-radius: 16px; padding: 25px 30px; margin-top: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); text-align: left; border: 1px solid var(--bg-accent); }
+.faq-q { font-size: 1.25rem; margin-bottom: 15px; display: flex; gap: 12px; }
+.faq-q span { color: var(--primary-color); font-weight: 900; }
+.faq-a { font-size: 1.15rem; color: var(--text-muted); display: flex; gap: 12px; margin-bottom: 0; }
+.faq-a i { color: #4CAF50; margin-top: 3px; font-size: 1.3rem; }
+
+/* 10. Final CTA */
+.cta-subtitle { font-size: 1.4rem; color: var(--text-muted); }
+.cta-footer { color: #8A757A; font-size: 1.05rem; font-weight: 500; }
+.cta-footer a { color: var(--accent-color) !important; text-decoration: none; }
+
+/* Animations */
+.fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 95, 126, 0.4); }
+    70% { transform: scale(1.03); box-shadow: 0 0 0 15px rgba(255, 95, 126, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 95, 126, 0); }
+}
+.pulse { animation: pulse 2s infinite; }
