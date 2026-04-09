@@ -14,28 +14,51 @@
 </head>
 <body>
 
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo-wrapper" style="display: flex; align-items: center; gap: 15px;">
+                <a href="#" class="logo">이지AI클래스</a>
+                <a href="https://canva.link/03mnbnq4x5wfwu9" target="_blank" class="instructor-tab">강사소개 자세히 보기 <i class="ph ph-magic-wand"></i></a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#pain-points">고민해결</a></li>
+                    <li><a href="#solution">교육소개</a></li>
+                    <li><a href="#features">주요기능</a></li>
+                    <li><a href="#how-it-works">수강방법</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
     <!-- 1. Hero -->
     <section class="hero dark-bg fade-in">
-        <div class="container text-center">
-            <h1 class="hero-title">
-                스마트폰이 어려우신가요?<br>
-                <span class="highlight">AI가 낯설지 않게, 사람이 반갑게 알려드립니다</span>
-            </h1>
-            <p class="hero-subtitle">
-                복잡한 설명은 빼고,<br>딱 필요한 것만 쉽고 친절하게 알려드려요
-            </p>
-            <img src="C:/Users/electrozone/.gemini/antigravity/brain/c5be8b8e-5746-47b5-9376-327d1eaec708/stylish_instructor_ahn_1773913356786.png" alt="세련된 50대 강사님 안성초" class="hero-image">
-            <a href="#cta" class="btn btn-primary btn-large">지금 무료로 시작하기</a>
-            <div class="trust-badges">
-                <span><i class="ph ph-check-circle"></i> 50~60대 맞춤 교육</span>
-                <span><i class="ph ph-check-circle"></i> 1:1 맞춤 설명</span>
-                <span><i class="ph ph-check-circle"></i> 누구나 따라할 수 있는 수업</span>
+        <div class="hero-container">
+            <div class="hero-content text-left">
+                <h1 class="hero-title">
+                    스마트폰이 어려우신가요?<br>
+                    <span class="highlight">AI가 낯설지 않게, 사람이 반갑게 알려드립니다</span>
+                </h1>
+                <p class="hero-subtitle">
+                    복잡한 설명은 빼고,<br>딱 필요한 것만 쉽고 친절하게 알려드려요
+                </p>
+                <a href="#cta" class="btn btn-primary btn-large">지금 무료로 시작하기</a>
+                <div class="trust-badges">
+                    <span><i class="ph ph-check-circle"></i> 50~60대 맞춤 교육</span>
+                    <span><i class="ph ph-check-circle"></i> 1:1 맞춤 설명</span>
+                    <span><i class="ph ph-check-circle"></i> 누구나 따라할 수 있는 수업</span>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="./hero-image.png" alt="세련된 50대 강사님 안성초" class="hero-image">
             </div>
         </div>
     </section>
 
     <!-- 2. Problem Empathy (Pain) -->
-    <section class="pain-points light-bg fade-in">
+    <section id="pain-points" class="pain-points light-bg fade-in">
         <div class="container text-center">
             <h2 class="section-title">혹시 이런 경험 있으신가요?</h2>
             <ul class="pain-list text-left">
@@ -52,7 +75,7 @@
     </section>
 
     <!-- 3. Solution -->
-    <section class="solution dark-bg fade-in">
+    <section id="solution" class="solution dark-bg fade-in">
         <div class="container text-center">
             <h2 class="section-title">이제 혼자 고민하지 마세요</h2>
             <p class="solution-intro">
@@ -78,7 +101,7 @@
     </section>
 
     <!-- 4. Key Features -->
-    <section class="features light-bg fade-in">
+    <section id="features" class="features light-bg fade-in">
         <div class="container text-center">
             <h2 class="section-title">쉽게 배우고 바로 써먹는 기능</h2>
             <div class="features-grid">
@@ -107,7 +130,7 @@
     </section>
 
     <!-- 5. How it works -->
-    <section class="how-it-works dark-bg fade-in">
+    <section id="how-it-works" class="how-it-works dark-bg fade-in">
         <div class="container text-center">
             <h2 class="section-title">이렇게 시작하세요 (3단계)</h2>
             <div class="steps-flex">
@@ -136,7 +159,7 @@
     <section class="benefits light-bg fade-in">
         <div class="container text-center">
             <h2 class="section-title">이제 이렇게 바뀝니다</h2>
-            <img src="C:/Users/electrozone/.gemini/antigravity/brain/c5be8b8e-5746-47b5-9376-327d1eaec708/happy_senior_learning_1773912748841.png" alt="스마트폰을 즐겁게 사용하는 모습" class="content-image">
+            <img src="./content-image.png" alt="스마트폰을 즐겁게 사용하는 모습" class="content-image">
             <ul class="benefits-list text-left">
                 <li><i class="ph ph-star"></i> 스마트폰이 편해집니다</li>
                 <li><i class="ph ph-star"></i> AI가 어렵지 않습니다</li>
@@ -177,7 +200,7 @@
     </section>
 
     <!-- 9. FAQ -->
-    <section class="faq light-bg fade-in">
+    <section id="faq" class="faq light-bg fade-in">
         <div class="container">
             <h2 class="section-title text-center">자주 묻는 질문</h2>
             <div class="faq-item">
